@@ -30,7 +30,7 @@ rsync -av ~/cachyos-setup/ user@new-machine:~/cachyos-setup/
 2. Log in, open a terminal and clone this repo:
 
    ```sh
-   git clone git@github.com:<you>/cachyos-setup.git ~/cachyos-setup
+   git clone https://github.com/aambernath/cachyos-setup.git ~/cachyos-setup
    cd ~/cachyos-setup
    ./restore.sh
    ```
