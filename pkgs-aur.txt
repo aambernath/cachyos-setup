@@ -1,0 +1,5 @@
+google-chrome
+icaclient
+openai-codex-bin
+visual-studio-code-bin
+zapzap
