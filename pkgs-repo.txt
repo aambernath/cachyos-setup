@@ -21,6 +21,7 @@ bluez-utils
 btop
 btrfs-assistant
 btrfs-progs
+cachyos-drm-awaiter
 cachyos-fish-config
 cachyos-hello
 cachyos-hooks
@@ -69,9 +70,9 @@ git
 glances
 gst-libav
 gst-plugin-pipewire
-gst-plugin-va
 gst-plugins-bad
 gst-plugins-ugly
+gst-plugin-va
 hdparm
 himalaya
 hwdetect
@@ -151,10 +152,10 @@ reflector
 remmina
 ripgrep
 rsync
-s-nail
 sg3_utils
 shelly
 smartmontools
+s-nail
 snapper
 sof-firmware
 sudo

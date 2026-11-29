@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# Snapshot this machine's setup (packages + configs, no app data) into ~/cachyos-setup.
+# Snapshot this machine's setup (packages + configs, no app data) into this repo folder.
 set -euo pipefail
-OUT="$HOME/cachyos-setup"
+OUT="$(cd "$(dirname "$0")" && pwd)"
 cd "$HOME"
 
 pacman -Qqen > "$OUT/pkgs-repo.txt"      # explicit, from repos
@@ -13,7 +13,7 @@ systemctl list-unit-files --state=enabled --no-legend | awk '{print $1}' > "$OUT
 # Config-only paths. Deliberately NOT included: browser profiles, Code cache,
 # teams, mozilla, .claude/projects|history|sessions, ssh keys, Documents etc.
 PATHS=(
-  .config/hypr .config/noctalia .config/uwsm .config/autostart .config/systemd
+  .config/hypr .config/noctalia .local/state/noctalia/settings.toml .config/uwsm .config/autostart .config/systemd
   .config/alacritty .config/kitty .config/ghostty .config/fish .config/btop
   .config/micro .config/cachyos .config/cachyos-hello.json
   .config/gtk-3.0 .config/gtk-4.0 .config/qt5ct .config/qt6ct .config/QtProject.conf
